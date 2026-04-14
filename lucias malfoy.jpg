@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Harry Potter Series</title>
+    <link rel="stylesheet" href="harry.css">
+</head>
+
+<body>
+<video autoplay muted loop class="bg-video">
+    <source src="Harry Potter Intro.mp4">
+</video>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="houses.html">Houses</a>
+        <a href="characters.html">Characters</a>
+        <a href="map.html">Map</a>
+    </nav>
+
+    <section id="series">
+        <h1>Harry Potter Series 🎬</h1>
+        <div class="serieshp"> <img src="All the New Books to Read This November, From Sci-Fi Novels to Memoirs.jpg">
+            <img src="Giant Spiders Are So Scary - Hobbit Pt_ 2.jpg"> <img src="download (8).jpg"> <img
+                src="download (13).jpg"> <img src="Harry Potter and the Order of the Phoenix.jpg"> <img
+                src="Harry Potter and the Half-Blood Prince.jpg"> <img src="New England version Deathly Hallows.jpg">
+        </div>
+    </section>
+    
+ <audio id="bgmusic" loop autoplay>
+        <source src="harry_potter_theme (1).mp3" type="audio/mpeg">
+    </audio>
+</body>
+
+</html>

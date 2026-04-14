@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Characters</title>
+<link rel="stylesheet" href="harry.css">
+</head>
+
+<body>
+<video autoplay muted loop class="bg-video">
+    <source src="Harry Potter Intro.mp4">
+</video>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="houses.html">Houses</a>
+    <a href="map.html">Map</a>
+    <a href="series.html">Series</a>
+</nav>
+
+<section id="characters">
+            <h1>Wizard World</h1>
+
+            <div class="card-container">
+
+                <div class="character-card">
+                    <img src="harry.jpg">
+                    <h2>Harry Potter</h2>
+                    <p>The ones that love us never really leave us.</p>
+                </div>
+
+                <div class="character-card">
+                    <img src="Hermione.jpg">
+                    <h2>Hermione</h2>
+                    <p>Books! And cleverness! There are more important things: friendship and bravery🧠</p>
+                </div>
+
+                <div class="character-card">
+                    <img src="ron.jpg">
+                    <h2>Ron</h2>
+                    <p>If We Die For Them, I'll Kill You, Harry!</p>
+                </div>
+
+                <div class="character-card">
+                    <img src="Draco Malfoy.jpg">
+                    <h2>Draco Malfoy</h2>
+                    <p>Red hair... and a hand-me-down robe. You must be a Weasley</p>
+                </div>
+                <div class="character-card">
+                    <img src="Ginny Weasley.jpg">
+                    <h2>Ginny Weasley</h2>
+                    <p>Anything's possible if you've got enough nerve.
+                    </p>
+                </div>
+
+                <div class="character-card">
+                    <img src="Harry Potter and the Deathly Hallows – Part 2 Phone Wallpaper _ Lord Voldemort.jpg">
+                    <h2>Lord Voldemort</h2>
+                    <p>Only I can live forever.</p>
+                </div>
+
+                <div class="character-card">
+                    <img src="Images of Dumbledore's Army.jpg">
+                    <h2>Albus Dumbledore</h2>
+                    <p> "It is our choices, Harry, that show what we truly are, far more than our abilities," emphasize
+                        character over talent, while "Happiness can be found, even in the darkest of times, if one only
+                        remembers to turn on the light," </p>
+                </div>
+                <div class="character-card">
+                    <img src="download (16).jpg">
+                    <h2>Rubeus Hagrid</h2>
+                    <p>Yer a wizard, Harry," "I should not have told you that," and "What's comin' will come, an' we'll
+                        meet it when it does"</p>
+                </div>
+                
+
+                <div class="character-card">
+                    <img src="wp1914212-professor-severus-snape-wallpapers.jpg">
+                    <h2>Severus Snape</h2>
+                    <p>I can teach you how to bewitch the mind and ensnare the senses. I can tell you how to bottle
+                        fame, brew glory, and even put a stopper in death.</p>
+                </div>
+                <div class="character-card">
+                    <img src="download (15).jpg">
+                    <h2>Dobby</h2>
+                    <p>Dobby is a free elf, and Dobby has come to save Harry Potter and his friends!🤝</p>
+                </div>
+                <div class="character-card">
+                    <img src="Minerva McGonagall's Headmaster portrait.jpg">
+                    <h2>Minerva McGonagall</h2>
+                    <p>"Why is it, when something happens, it is always you three?"</p>
+                </div>
+                <div class="character-card">
+                    <img src="download (12).jpg">
+                    <h2>Sirius Black</h2>
+                    <p>We've all got both light and dark inside us. What matters is the part we choose to act on...
+                        that's who we really are</p>
+                </div>
+
+
+                
+
+        
+                </div>
+
+            </div>
+        </section>
+
+ <audio id="bgmusic" loop autoplay>
+        <source src="harry_potter_theme (1).mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>

@@ -1,0 +1,376 @@
+/* Body editing yha se ki hai  */
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: radial-gradient(circle, #0a0a0a, #000);
+    color: white;
+}
+
+/* nav  bar ko yha se simple edit kiya h*/
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(72, 73, 89, 0.7);
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+}
+
+/*  center content ko yha se animation diye hai  */
+.center-content {
+    height: 80vh;              
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+    text-align: center;
+
+    max-width: 800px;
+    margin: auto;
+
+    color: #ecb939;
+    font-size: 18px;
+    line-height: 2;
+
+    text-shadow: 0 0 10px gold, 0 0 20px orange;
+}
+/* harry potter intro yaha se formating hua h  */
+.hp-text {
+    display: flex;
+    font-size: 18px;
+    max-width: 100%;
+    margin: 10px auto;
+    line-height: 2.5;
+    color: #ecb939;
+    text-align: left;
+    text-shadow: 0 0 10px gold, 0 0 20px orange;
+}
+
+/* heading ka style yah se control hoga */
+#home h1 {
+    animation: floatTitle 3s ease-in-out infinite;
+}
+
+@keyframes floatTitle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* nav bar yha se control hoga  */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(72, 73, 89, 0.7);
+    padding: 10px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+}
+
+/* character ke sections  */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* character sections tamplate yah se control honge  */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* character color border text transition alignment  */
+.character-card {
+    background: rgba(76, 53, 106, 0.7);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.character-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gold;
+}
+
+.character-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.character-card h2 {
+    margin: 10px 0;
+    color: gold;
+}
+
+.character-card p {
+    padding: 0 10px 15px;
+    font-size: 18px;
+    font-style: italic;
+    color: #f6b207;
+}
+
+/*HP house editing */
+.Houses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.house {
+    padding: 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.house:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px red;
+}
+
+.gryff { background: #7f0909; }
+.slyth { background: #0d6217; }
+.raven { background: #0e1a40; }
+.huff { background: #ecb939; color: black; }
+
+/* series hp ki yha se control hui hai*/
+.serieshp {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.serieshp img {
+    width: 200px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.serieshp img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px orange;
+}
+
+/* yha se humne background video add ki hai*/
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* kyuki hum chhatethe ki video bacground me use ho to humne ye controls add kiye */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(22, 20, 20, 0.6);
+    z-index: -1;
+}
+
+/* Yha se humne sare headings control kiye hai  */
+h1 {
+    font-size: 50px;
+    color: gold;
+}
+
+/* Map ko kaisa dikahana hai yha se control hua h  */
+#map img {
+    width: 50%;
+    max-width: 1000px;
+    border-radius: 25px;
+    display: block;
+    margin: 35px;
+    transition: 0.5s ease;
+}
+
+#map img:hover {
+    transform: scale(1.08) rotate(1deg);
+    box-shadow: 0 0 40px rgb(38, 0, 255), 0 0 80px rgba(255,215,0,0.5);
+    filter: brightness(1.2);
+}
+
+/* bin JS ke audio chla papa mushkil tha but humne add kiya as  a loop*/
+#toggle {
+    display: none;
+}
+
+.logo {
+    font-size: 30px;
+    color: gold;
+    text-align: center;
+    display: block;
+    margin: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    text-shadow: 0 0 20px rgb(228, 196, 9);
+    transform: scale(1.05);
+}
+
+
+audio {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+}
+
+/* ye audio tbhi on krega jb website me hum  click kre yah menu  on krenge  */
+#toggle:checked ~ .audio-container audio {
+    display: block;
+}
+/* home page introduction */
+.hp-text {
+    text-align: center;
+    max-width: 700px;
+    margin: 40px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(255, 255, 255);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ── Background Video ── */
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* ── Dark Overlay ── */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+/* ── Main Content Wrapper ── */
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ── Navigation ── */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+}
+
+nav a {
+    color: #f0c040;
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background: rgba(240, 192, 64, 0.2);
+    color: #fff;
+}
+
+/* ── Hero Section ── */
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex: 1;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: #f0c040;
+    text-shadow: 0 0 20px rgba(240, 192, 64, 0.8),
+                 0 0 40px rgba(240, 192, 64, 0.4);
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px rgba(240, 192, 64, 0.6); }
+    to   { text-shadow: 0 0 30px rgba(240, 192, 64, 1),
+                        0 0 60px rgba(240, 192, 64, 0.5); }
+}
+
+/* ── Description Text ── */
+.hp-text {
+    max-width: 650px;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #e8e8e8;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    margin-bottom: 40px;
+}
+
+/* ── Enter Button ── */
+.enter-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    background: rgba(240, 192, 64, 0.15);
+    color: #f0c040;
+    border: 2px solid #f0c040;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+.enter-btn:hover {
+    background: #f0c040;
+    color: #1a1a1a;
+    transform: scale(1.05);
+}

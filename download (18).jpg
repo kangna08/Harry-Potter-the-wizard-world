@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Home</title>
+    <link rel="stylesheet" href="harry.css">
+</head>
+
+<body>
+
+    <!-- Background Video -->
+    <video autoplay muted loop class="bg-video">
+        <source src="Harry Potter Intro.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <!-- Navigation -->
+        <nav>
+            <a href="houses.html">🏰 Houses</a>
+            <a href="characters.html">🧙 Characters</a>
+            <a href="map.html">🗺️ Map</a>
+            <a href="series.html">📖 Series</a>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home">
+            <h1>⚡ Welcome to Hogwarts ⚡</h1>
+            <p class="hp-text">
